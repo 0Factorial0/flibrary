@@ -1030,5 +1030,11 @@ const seriesData = [
     "releasedate": "2018",
     "genre": "Sci-Fi",
     "rating": "8.7"
+  },
+  {
+    "name": "Cunk on Cinema",
+    "releasedate": "2026",
+    "genre": "Comedy",
+    "rating": "8.6"
   }
 ];
