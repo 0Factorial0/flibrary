@@ -3082,5 +3082,11 @@ const moviesData = [
     "releasedate": "1903",
     "genre": "Short",
     "rating": "8.2"
+  },
+  {
+    "name": "Paprika",
+    "releasedate": "1999",
+    "genre": "Animation",
+    "rating": "8.5"
   }
 ];
